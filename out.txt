@@ -1,0 +1,7 @@
+Analyzing auth_screen.dart...
+
+  error - auth_screen.dart:41:9 - The named parameter 'options' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'options'. - undefined_named_parameter
+  error - auth_screen.dart:41:24 - The name 'AuthenticationOptions' isn't a class. Try correcting the name to match an existing class. - creation_with_non_type
+   info - auth_screen.dart:80:37 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+
+3 issues found.
